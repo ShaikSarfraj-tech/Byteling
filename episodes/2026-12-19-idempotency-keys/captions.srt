@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:01,010
+You tap Pay.
+
+2
+00:00:01,010 --> 00:00:01,970
+The app freezes.
+
+3
+00:00:01,970 --> 00:00:02,770
+You tap again.
+
+4
+00:00:02,770 --> 00:00:04,479
+Did you just pay twice?
+
+5
+00:00:04,529 --> 00:00:05,609
+Here's the problem.
+
+6
+00:00:05,609 --> 00:00:08,209
+Your first request did reach the server.
+
+7
+00:00:08,209 --> 00:00:09,929
+The card was charged.
+
+8
+00:00:09,929 --> 00:00:12,305
+Only the response got lost.
+
+9
+00:00:12,335 --> 00:00:14,135
+So the app retries, and the server
+
+10
+00:00:14,135 --> 00:00:15,975
+sees a brand new request.
+
+11
+00:00:15,975 --> 00:00:17,551
+Charge number two.
+
+12
+00:00:17,601 --> 00:00:19,761
+The fix is an idempotency key.
+
+13
+00:00:19,761 --> 00:00:22,721
+The app makes one random ID per payment,
+
+14
+00:00:22,721 --> 00:00:24,991
+and sends it with every retry.
+
+15
+00:00:25,021 --> 00:00:27,421
+The server checks: have I seen this key?
+
+16
+00:00:27,421 --> 00:00:27,861
+No?
+
+17
+00:00:27,861 --> 00:00:30,583
+Run the charge, and save the response.
+
+18
+00:00:30,583 --> 00:00:30,863
+Yes?
+
+19
+00:00:30,863 --> 00:00:32,103
+Don't charge again.
+
+20
+00:00:32,103 --> 00:00:34,575
+Just return the saved response.
+
+21
+00:00:34,625 --> 00:00:36,625
+Stripe works exactly like this.
+
+22
+00:00:36,625 --> 00:00:39,465
+It keeps keys for at least 24 hours,
+
+23
+00:00:39,465 --> 00:00:41,936
+and even replays saved errors.
+
+24
+00:00:41,966 --> 00:00:45,086
+And an IETF draft is turning
+
+25
+00:00:45,086 --> 00:00:47,206
+the Idempotency-Key header into a
+
+26
+00:00:47,206 --> 00:00:47,979
+standard.
+
+27
+00:00:48,029 --> 00:00:48,549
+The rule?
+
+28
+00:00:48,549 --> 00:00:49,869
+Retries will happen.
+
+29
+00:00:49,869 --> 00:00:51,969
+Make them safe to repeat.
+
