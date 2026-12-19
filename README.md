@@ -25,6 +25,7 @@ and deliverables in `episodes/<name>/`:
 - `2026-11-12-go-json-v2` — "Go 1.27 finally fixes encoding/json" (json/v2)
 - `2026-11-13-microsoft-365-outage` — "Why Outlook and Teams went down worldwide" (health checks, cascading failure)
 - `2026-12-19-idempotency-keys` — "Why you don't get charged twice" (idempotency keys, Stripe, IETF draft)
+- `2026-12-19-jwt-logout` — "Why logging out doesn't kill your JWT" (stateless tokens, refresh tokens, denylist)
 
 ## How it works
 

@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:01,210
+You click log out.
+
+2
+00:00:01,210 --> 00:00:03,490
+But a stolen token still works.
+
+3
+00:00:03,490 --> 00:00:04,617
+Here's why.
+
+4
+00:00:04,667 --> 00:00:07,867
+Many apps log you in with a JWT. It
+
+5
+00:00:07,867 --> 00:00:10,787
+holds your user ID, an expiry time,
+
+6
+00:00:10,787 --> 00:00:12,027
+and a signature.
+
+7
+00:00:12,057 --> 00:00:13,737
+On each request, the server just
+
+8
+00:00:13,737 --> 00:00:16,137
+checks the signature and the expiry.
+
+9
+00:00:16,137 --> 00:00:17,897
+No database lookup.
+
+10
+00:00:17,897 --> 00:00:19,651
+That's why it's fast.
+
+11
+00:00:19,681 --> 00:00:21,281
+But that's also the catch.
+
+12
+00:00:21,281 --> 00:00:23,521
+Logging out often just deletes the
+
+13
+00:00:23,521 --> 00:00:25,213
+token from your browser.
+
+14
+00:00:25,243 --> 00:00:27,643
+If an attacker copied it, the server still
+
+15
+00:00:27,643 --> 00:00:30,323
+sees a valid signature, and lets them in,
+
+16
+00:00:30,323 --> 00:00:32,084
+until it expires.
+
+17
+00:00:32,134 --> 00:00:34,134
+So how do real systems fix it?
+
+18
+00:00:34,134 --> 00:00:36,054
+Keep access tokens short.
+
+19
+00:00:36,054 --> 00:00:37,800
+Minutes, not days.
+
+20
+00:00:37,810 --> 00:00:39,450
+Pair them with a refresh token
+
+21
+00:00:39,450 --> 00:00:41,410
+the server tracks, and revoke it
+
+22
+00:00:41,410 --> 00:00:42,496
+on logout.
+
+23
+00:00:42,526 --> 00:00:44,446
+Need an instant kill switch?
+
+24
+00:00:44,446 --> 00:00:46,886
+Keep a denylist of revoked tokens,
+
+25
+00:00:46,886 --> 00:00:49,086
+and check it on every request.
+
+26
+00:00:49,136 --> 00:00:49,736
+The rule?
+
+27
+00:00:49,736 --> 00:00:52,496
+A JWT is a signed promise.
+
+28
+00:00:52,496 --> 00:00:53,696
+You can't take it back.
+
+29
+00:00:53,696 --> 00:00:55,968
+So make it expire fast.
+
