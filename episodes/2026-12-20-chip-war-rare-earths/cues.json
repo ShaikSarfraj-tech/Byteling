@@ -1,0 +1,208 @@
+{
+ "c": {
+  "nvidia": 0.25,
+  "paused": 1.01,
+  "china0": 2.49,
+  "allows": 4.77,
+  "reuters": 5.748,
+  "halted": 7.348,
+  "compliant": 8.268,
+  "l20": 10.495,
+  "reason": 11.668,
+  "wash": 12.927,
+  "smuggling": 14.686,
+  "congress": 15.647,
+  "bills": 17.927,
+  "lever": 18.625,
+  "rare": 20.145,
+  "dy": 21.505,
+  "magnets": 22.945,
+  "hot": 25.185,
+  "refine": 25.707,
+  "pct": 27.16,
+  "no": 29.627,
+  "oxide": 30.707,
+  "us": 32.575,
+  "y2025": 33.547,
+  "trend": 35.072,
+  "chips": 37.272,
+  "materials": 39.072,
+  "weapons": 42.312,
+  "jan": 43.116,
+  "tenth": 44.156,
+  "pause": 45.436,
+  "endw": 48.316,
+  "end": 48.863,
+  "safe": 50.823,
+  "supply": 51.543,
+  "chain": 51.989,
+  "duration": 53.271
+ },
+ "sfx": [
+  {
+   "type": "click",
+   "t": 0.3
+  },
+  {
+   "type": "thud",
+   "t": 1.11,
+   "gain": 1.0
+  },
+  {
+   "type": "zap",
+   "t": 1.11,
+   "gain": 0.6
+  },
+  {
+   "type": "click",
+   "t": 2.54
+  },
+  {
+   "type": "click",
+   "t": 4.82
+  },
+  {
+   "type": "whoosh",
+   "t": 5.698
+  },
+  {
+   "type": "type",
+   "t": 5.948,
+   "dur": 0.9
+  },
+  {
+   "type": "click",
+   "t": 8.318
+  },
+  {
+   "type": "click",
+   "t": 10.545
+  },
+  {
+   "type": "click",
+   "t": 11.718
+  },
+  {
+   "type": "whoosh",
+   "t": 12.877
+  },
+  {
+   "type": "type",
+   "t": 13.127,
+   "dur": 0.7
+  },
+  {
+   "type": "click",
+   "t": 14.736
+  },
+  {
+   "type": "click",
+   "t": 15.697
+  },
+  {
+   "type": "click",
+   "t": 17.977
+  },
+  {
+   "type": "whoosh",
+   "t": 18.575
+  },
+  {
+   "type": "click",
+   "t": 20.195
+  },
+  {
+   "type": "click",
+   "t": 21.555
+  },
+  {
+   "type": "click",
+   "t": 22.995
+  },
+  {
+   "type": "power",
+   "t": 25.085
+  },
+  {
+   "type": "whoosh",
+   "t": 25.657
+  },
+  {
+   "type": "click",
+   "t": 27.21
+  },
+  {
+   "type": "thud",
+   "t": 29.727,
+   "gain": 1.0
+  },
+  {
+   "type": "zap",
+   "t": 29.727,
+   "gain": 0.5
+  },
+  {
+   "type": "click",
+   "t": 30.757
+  },
+  {
+   "type": "click",
+   "t": 33.597
+  },
+  {
+   "type": "whoosh",
+   "t": 35.022
+  },
+  {
+   "type": "click",
+   "t": 37.322
+  },
+  {
+   "type": "click",
+   "t": 39.122
+  },
+  {
+   "type": "thud",
+   "t": 42.312,
+   "gain": 0.9
+  },
+  {
+   "type": "zap",
+   "t": 42.362,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "t": 43.066
+  },
+  {
+   "type": "type",
+   "t": 43.316,
+   "dur": 0.6
+  },
+  {
+   "type": "click",
+   "t": 44.206
+  },
+  {
+   "type": "click",
+   "t": 45.486
+  },
+  {
+   "type": "click",
+   "t": 48.366
+  },
+  {
+   "type": "whoosh",
+   "t": 48.813
+  },
+  {
+   "type": "click",
+   "t": 50.873
+  },
+  {
+   "type": "click",
+   "t": 52.039
+  }
+ ]
+}

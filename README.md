@@ -26,6 +26,7 @@ and deliverables in `episodes/<name>/`:
 - `2026-11-13-microsoft-365-outage` — "Why Outlook and Teams went down worldwide" (health checks, cascading failure)
 - `2026-12-19-idempotency-keys` — "Why you don't get charged twice" (idempotency keys, Stripe, IETF draft)
 - `2026-12-19-jwt-logout` — "Why logging out doesn't kill your JWT" (stateless tokens, refresh tokens, denylist)
+- `2026-12-20-chip-war-rare-earths` — "Nvidia paused China chips. China holds the rare earths." (export controls, dysprosium)
 
 ## How it works
 

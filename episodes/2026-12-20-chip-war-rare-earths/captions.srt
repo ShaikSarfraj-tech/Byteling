@@ -1,0 +1,100 @@
+1
+00:00:00,250 --> 00:00:02,970
+Nvidia just paused AI chips for China.
+
+2
+00:00:02,970 --> 00:00:04,330
+Chips the U.S.
+
+3
+00:00:04,330 --> 00:00:05,718
+still allows.
+
+4
+00:00:05,748 --> 00:00:08,268
+Reuters reports Nvidia halted several
+
+5
+00:00:08,268 --> 00:00:11,268
+export-compliant chips, like the L20.
+
+6
+00:00:11,268 --> 00:00:12,927
+No reason given.
+
+7
+00:00:12,927 --> 00:00:15,367
+But Washington is probing chip smuggling,
+
+8
+00:00:15,367 --> 00:00:18,595
+and Congress is debating new export bills.
+
+9
+00:00:18,625 --> 00:00:21,185
+China has its own lever: rare earths.
+
+10
+00:00:21,185 --> 00:00:23,505
+Like dysprosium, which keeps magnets
+
+11
+00:00:23,505 --> 00:00:25,707
+in motors strong when they get hot.
+
+12
+00:00:25,707 --> 00:00:28,547
+China refines about 98% of it.
+
+13
+00:00:28,547 --> 00:00:31,267
+And reports say no dysprosium oxide
+
+14
+00:00:31,267 --> 00:00:32,987
+has shipped to the U.S.
+
+15
+00:00:32,987 --> 00:00:35,042
+since 2025.
+
+16
+00:00:35,072 --> 00:00:35,792
+The trend?
+
+17
+00:00:35,792 --> 00:00:37,832
+America controls the chips.
+
+18
+00:00:37,832 --> 00:00:39,952
+China controls the materials.
+
+19
+00:00:39,952 --> 00:00:42,312
+Both are turning supply chains into
+
+20
+00:00:42,312 --> 00:00:43,106
+weapons.
+
+21
+00:00:43,116 --> 00:00:45,796
+Watch January tenth, when China's pause
+
+22
+00:00:45,796 --> 00:00:48,076
+on wider rare-earth controls is set
+
+23
+00:00:48,076 --> 00:00:48,833
+to end.
+
+24
+00:00:48,863 --> 00:00:51,143
+For tech, your product is only as safe
+
+25
+00:00:51,143 --> 00:00:52,971
+as its supply chain.
+

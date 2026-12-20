@@ -1,0 +1,1309 @@
+{
+ "duration": 53.271,
+ "sentences": [
+  {
+   "index": 0,
+   "start": 0.25,
+   "end": 5.368,
+   "text": "Nvidia just paused AI chips for China. Chips the U.S. still allows."
+  },
+  {
+   "index": 1,
+   "start": 5.748,
+   "end": 12.587,
+   "text": "Reuters reports Nvidia halted several export-compliant chips, like the L20. No reason given."
+  },
+  {
+   "index": 2,
+   "start": 12.927,
+   "end": 18.245,
+   "text": "But Washington is probing chip smuggling, and Congress is debating new export bills."
+  },
+  {
+   "index": 3,
+   "start": 18.625,
+   "end": 25.367,
+   "text": "China has its own lever: rare earths. Like dysprosium, which keeps magnets in motors strong when they get hot."
+  },
+  {
+   "index": 4,
+   "start": 25.707,
+   "end": 34.692,
+   "text": "China refines about 98% of it. And reports say no dysprosium oxide has shipped to the U.S. since 2025."
+  },
+  {
+   "index": 5,
+   "start": 35.072,
+   "end": 42.756,
+   "text": "The trend? America controls the chips. China controls the materials. Both are turning supply chains into weapons."
+  },
+  {
+   "index": 6,
+   "start": 43.116,
+   "end": 48.483,
+   "text": "Watch January tenth, when China's pause on wider rare-earth controls is set to end."
+  },
+  {
+   "index": 7,
+   "start": 48.863,
+   "end": 52.371,
+   "text": "For tech, your product is only as safe as its supply chain."
+  }
+ ],
+ "words": [
+  {
+   "text": "Nvidia",
+   "kw": true,
+   "start": 0.25,
+   "end": 0.81,
+   "sentence": 0
+  },
+  {
+   "text": "just",
+   "kw": false,
+   "start": 0.81,
+   "end": 1.01,
+   "sentence": 0
+  },
+  {
+   "text": "paused",
+   "kw": true,
+   "start": 1.01,
+   "end": 1.41,
+   "sentence": 0
+  },
+  {
+   "text": "AI",
+   "kw": false,
+   "start": 1.41,
+   "end": 1.85,
+   "sentence": 0
+  },
+  {
+   "text": "chips",
+   "kw": false,
+   "start": 1.85,
+   "end": 2.29,
+   "sentence": 0
+  },
+  {
+   "text": "for",
+   "kw": false,
+   "start": 2.29,
+   "end": 2.49,
+   "sentence": 0
+  },
+  {
+   "text": "China.",
+   "kw": true,
+   "start": 2.49,
+   "end": 2.97,
+   "sentence": 0
+  },
+  {
+   "text": "Chips",
+   "kw": false,
+   "start": 2.97,
+   "end": 3.41,
+   "sentence": 0
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 3.41,
+   "end": 3.936,
+   "sentence": 0
+  },
+  {
+   "text": "U.S.",
+   "kw": false,
+   "start": 3.936,
+   "end": 4.33,
+   "sentence": 0
+  },
+  {
+   "text": "still",
+   "kw": false,
+   "start": 4.33,
+   "end": 4.77,
+   "sentence": 0
+  },
+  {
+   "text": "allows.",
+   "kw": true,
+   "start": 4.77,
+   "end": 5.368,
+   "sentence": 0
+  },
+  {
+   "text": "Reuters",
+   "kw": true,
+   "start": 5.748,
+   "end": 6.268,
+   "sentence": 1
+  },
+  {
+   "text": "reports",
+   "kw": false,
+   "start": 6.268,
+   "end": 6.748,
+   "sentence": 1
+  },
+  {
+   "text": "Nvidia",
+   "kw": false,
+   "start": 6.748,
+   "end": 7.348,
+   "sentence": 1
+  },
+  {
+   "text": "halted",
+   "kw": false,
+   "start": 7.348,
+   "end": 7.828,
+   "sentence": 1
+  },
+  {
+   "text": "several",
+   "kw": false,
+   "start": 7.828,
+   "end": 8.268,
+   "sentence": 1
+  },
+  {
+   "text": "export-compliant",
+   "kw": true,
+   "start": 8.268,
+   "end": 9.461,
+   "sentence": 1
+  },
+  {
+   "text": "chips,",
+   "kw": false,
+   "start": 9.461,
+   "end": 9.908,
+   "sentence": 1
+  },
+  {
+   "text": "like",
+   "kw": false,
+   "start": 9.908,
+   "end": 10.108,
+   "sentence": 1
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 10.108,
+   "end": 10.495,
+   "sentence": 1
+  },
+  {
+   "text": "L20.",
+   "kw": true,
+   "start": 10.495,
+   "end": 11.268,
+   "sentence": 1
+  },
+  {
+   "text": "No",
+   "kw": false,
+   "start": 11.268,
+   "end": 11.668,
+   "sentence": 1
+  },
+  {
+   "text": "reason",
+   "kw": false,
+   "start": 11.668,
+   "end": 12.308,
+   "sentence": 1
+  },
+  {
+   "text": "given.",
+   "kw": false,
+   "start": 12.308,
+   "end": 12.587,
+   "sentence": 1
+  },
+  {
+   "text": "But",
+   "kw": false,
+   "start": 12.927,
+   "end": 13.046,
+   "sentence": 2
+  },
+  {
+   "text": "Washington",
+   "kw": false,
+   "start": 13.046,
+   "end": 13.726,
+   "sentence": 2
+  },
+  {
+   "text": "is",
+   "kw": false,
+   "start": 13.726,
+   "end": 13.886,
+   "sentence": 2
+  },
+  {
+   "text": "probing",
+   "kw": false,
+   "start": 13.886,
+   "end": 14.407,
+   "sentence": 2
+  },
+  {
+   "text": "chip",
+   "kw": false,
+   "start": 14.407,
+   "end": 14.686,
+   "sentence": 2
+  },
+  {
+   "text": "smuggling,",
+   "kw": true,
+   "start": 14.686,
+   "end": 15.367,
+   "sentence": 2
+  },
+  {
+   "text": "and",
+   "kw": false,
+   "start": 15.367,
+   "end": 15.647,
+   "sentence": 2
+  },
+  {
+   "text": "Congress",
+   "kw": false,
+   "start": 15.647,
+   "end": 16.246,
+   "sentence": 2
+  },
+  {
+   "text": "is",
+   "kw": false,
+   "start": 16.246,
+   "end": 16.446,
+   "sentence": 2
+  },
+  {
+   "text": "debating",
+   "kw": false,
+   "start": 16.446,
+   "end": 17.046,
+   "sentence": 2
+  },
+  {
+   "text": "new",
+   "kw": false,
+   "start": 17.046,
+   "end": 17.327,
+   "sentence": 2
+  },
+  {
+   "text": "export",
+   "kw": true,
+   "start": 17.327,
+   "end": 17.927,
+   "sentence": 2
+  },
+  {
+   "text": "bills.",
+   "kw": false,
+   "start": 17.927,
+   "end": 18.245,
+   "sentence": 2
+  },
+  {
+   "text": "China",
+   "kw": false,
+   "start": 18.625,
+   "end": 19.025,
+   "sentence": 3
+  },
+  {
+   "text": "has",
+   "kw": false,
+   "start": 19.025,
+   "end": 19.225,
+   "sentence": 3
+  },
+  {
+   "text": "its",
+   "kw": false,
+   "start": 19.225,
+   "end": 19.465,
+   "sentence": 3
+  },
+  {
+   "text": "own",
+   "kw": false,
+   "start": 19.465,
+   "end": 19.665,
+   "sentence": 3
+  },
+  {
+   "text": "lever:",
+   "kw": false,
+   "start": 19.665,
+   "end": 20.145,
+   "sentence": 3
+  },
+  {
+   "text": "rare",
+   "kw": true,
+   "start": 20.145,
+   "end": 20.505,
+   "sentence": 3
+  },
+  {
+   "text": "earths.",
+   "kw": true,
+   "start": 20.505,
+   "end": 21.185,
+   "sentence": 3
+  },
+  {
+   "text": "Like",
+   "kw": false,
+   "start": 21.185,
+   "end": 21.505,
+   "sentence": 3
+  },
+  {
+   "text": "dysprosium,",
+   "kw": true,
+   "start": 21.505,
+   "end": 22.385,
+   "sentence": 3
+  },
+  {
+   "text": "which",
+   "kw": false,
+   "start": 22.385,
+   "end": 22.625,
+   "sentence": 3
+  },
+  {
+   "text": "keeps",
+   "kw": false,
+   "start": 22.625,
+   "end": 22.945,
+   "sentence": 3
+  },
+  {
+   "text": "magnets",
+   "kw": false,
+   "start": 22.945,
+   "end": 23.505,
+   "sentence": 3
+  },
+  {
+   "text": "in",
+   "kw": false,
+   "start": 23.505,
+   "end": 23.705,
+   "sentence": 3
+  },
+  {
+   "text": "motors",
+   "kw": false,
+   "start": 23.705,
+   "end": 24.185,
+   "sentence": 3
+  },
+  {
+   "text": "strong",
+   "kw": false,
+   "start": 24.185,
+   "end": 24.585,
+   "sentence": 3
+  },
+  {
+   "text": "when",
+   "kw": false,
+   "start": 24.585,
+   "end": 24.745,
+   "sentence": 3
+  },
+  {
+   "text": "they",
+   "kw": false,
+   "start": 24.745,
+   "end": 24.945,
+   "sentence": 3
+  },
+  {
+   "text": "get",
+   "kw": false,
+   "start": 24.945,
+   "end": 25.185,
+   "sentence": 3
+  },
+  {
+   "text": "hot.",
+   "kw": true,
+   "start": 25.185,
+   "end": 25.367,
+   "sentence": 3
+  },
+  {
+   "text": "China",
+   "kw": false,
+   "start": 25.707,
+   "end": 26.147,
+   "sentence": 4
+  },
+  {
+   "text": "refines",
+   "kw": false,
+   "start": 26.147,
+   "end": 26.827,
+   "sentence": 4
+  },
+  {
+   "text": "about",
+   "kw": false,
+   "start": 26.827,
+   "end": 27.16,
+   "sentence": 4
+  },
+  {
+   "text": "98%",
+   "kw": true,
+   "start": 27.16,
+   "end": 28.187,
+   "sentence": 4
+  },
+  {
+   "text": "of",
+   "kw": false,
+   "start": 28.187,
+   "end": 28.307,
+   "sentence": 4
+  },
+  {
+   "text": "it.",
+   "kw": false,
+   "start": 28.307,
+   "end": 28.547,
+   "sentence": 4
+  },
+  {
+   "text": "And",
+   "kw": false,
+   "start": 28.547,
+   "end": 28.787,
+   "sentence": 4
+  },
+  {
+   "text": "reports",
+   "kw": false,
+   "start": 28.787,
+   "end": 29.347,
+   "sentence": 4
+  },
+  {
+   "text": "say",
+   "kw": false,
+   "start": 29.347,
+   "end": 29.627,
+   "sentence": 4
+  },
+  {
+   "text": "no",
+   "kw": false,
+   "start": 29.627,
+   "end": 29.867,
+   "sentence": 4
+  },
+  {
+   "text": "dysprosium",
+   "kw": false,
+   "start": 29.867,
+   "end": 30.707,
+   "sentence": 4
+  },
+  {
+   "text": "oxide",
+   "kw": true,
+   "start": 30.707,
+   "end": 31.267,
+   "sentence": 4
+  },
+  {
+   "text": "has",
+   "kw": false,
+   "start": 31.267,
+   "end": 31.507,
+   "sentence": 4
+  },
+  {
+   "text": "shipped",
+   "kw": false,
+   "start": 31.507,
+   "end": 31.867,
+   "sentence": 4
+  },
+  {
+   "text": "to",
+   "kw": false,
+   "start": 31.867,
+   "end": 32.027,
+   "sentence": 4
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 32.027,
+   "end": 32.575,
+   "sentence": 4
+  },
+  {
+   "text": "U.S.",
+   "kw": true,
+   "start": 32.575,
+   "end": 32.987,
+   "sentence": 4
+  },
+  {
+   "text": "since",
+   "kw": false,
+   "start": 32.987,
+   "end": 33.547,
+   "sentence": 4
+  },
+  {
+   "text": "2025.",
+   "kw": true,
+   "start": 33.547,
+   "end": 34.692,
+   "sentence": 4
+  },
+  {
+   "text": "The",
+   "kw": false,
+   "start": 35.072,
+   "end": 35.232,
+   "sentence": 5
+  },
+  {
+   "text": "trend?",
+   "kw": false,
+   "start": 35.232,
+   "end": 35.792,
+   "sentence": 5
+  },
+  {
+   "text": "America",
+   "kw": false,
+   "start": 35.792,
+   "end": 36.432,
+   "sentence": 5
+  },
+  {
+   "text": "controls",
+   "kw": false,
+   "start": 36.432,
+   "end": 37.112,
+   "sentence": 5
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 37.112,
+   "end": 37.272,
+   "sentence": 5
+  },
+  {
+   "text": "chips.",
+   "kw": true,
+   "start": 37.272,
+   "end": 37.832,
+   "sentence": 5
+  },
+  {
+   "text": "China",
+   "kw": false,
+   "start": 37.832,
+   "end": 38.312,
+   "sentence": 5
+  },
+  {
+   "text": "controls",
+   "kw": false,
+   "start": 38.312,
+   "end": 38.912,
+   "sentence": 5
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 38.912,
+   "end": 39.072,
+   "sentence": 5
+  },
+  {
+   "text": "materials.",
+   "kw": true,
+   "start": 39.072,
+   "end": 39.952,
+   "sentence": 5
+  },
+  {
+   "text": "Both",
+   "kw": false,
+   "start": 39.952,
+   "end": 40.312,
+   "sentence": 5
+  },
+  {
+   "text": "are",
+   "kw": false,
+   "start": 40.312,
+   "end": 40.592,
+   "sentence": 5
+  },
+  {
+   "text": "turning",
+   "kw": false,
+   "start": 40.592,
+   "end": 40.992,
+   "sentence": 5
+  },
+  {
+   "text": "supply",
+   "kw": false,
+   "start": 40.992,
+   "end": 41.512,
+   "sentence": 5
+  },
+  {
+   "text": "chains",
+   "kw": false,
+   "start": 41.512,
+   "end": 42.032,
+   "sentence": 5
+  },
+  {
+   "text": "into",
+   "kw": false,
+   "start": 42.032,
+   "end": 42.312,
+   "sentence": 5
+  },
+  {
+   "text": "weapons.",
+   "kw": true,
+   "start": 42.312,
+   "end": 42.756,
+   "sentence": 5
+  },
+  {
+   "text": "Watch",
+   "kw": false,
+   "start": 43.116,
+   "end": 43.516,
+   "sentence": 6
+  },
+  {
+   "text": "January",
+   "kw": true,
+   "start": 43.516,
+   "end": 44.156,
+   "sentence": 6
+  },
+  {
+   "text": "tenth,",
+   "kw": true,
+   "start": 44.156,
+   "end": 44.596,
+   "sentence": 6
+  },
+  {
+   "text": "when",
+   "kw": false,
+   "start": 44.596,
+   "end": 44.876,
+   "sentence": 6
+  },
+  {
+   "text": "China's",
+   "kw": false,
+   "start": 44.876,
+   "end": 45.436,
+   "sentence": 6
+  },
+  {
+   "text": "pause",
+   "kw": false,
+   "start": 45.436,
+   "end": 45.796,
+   "sentence": 6
+  },
+  {
+   "text": "on",
+   "kw": false,
+   "start": 45.796,
+   "end": 45.996,
+   "sentence": 6
+  },
+  {
+   "text": "wider",
+   "kw": false,
+   "start": 45.996,
+   "end": 46.386,
+   "sentence": 6
+  },
+  {
+   "text": "rare-earth",
+   "kw": false,
+   "start": 46.386,
+   "end": 47.036,
+   "sentence": 6
+  },
+  {
+   "text": "controls",
+   "kw": false,
+   "start": 47.036,
+   "end": 47.596,
+   "sentence": 6
+  },
+  {
+   "text": "is",
+   "kw": false,
+   "start": 47.596,
+   "end": 47.796,
+   "sentence": 6
+  },
+  {
+   "text": "set",
+   "kw": false,
+   "start": 47.796,
+   "end": 48.076,
+   "sentence": 6
+  },
+  {
+   "text": "to",
+   "kw": false,
+   "start": 48.076,
+   "end": 48.316,
+   "sentence": 6
+  },
+  {
+   "text": "end.",
+   "kw": true,
+   "start": 48.316,
+   "end": 48.483,
+   "sentence": 6
+  },
+  {
+   "text": "For",
+   "kw": false,
+   "start": 48.863,
+   "end": 49.063,
+   "sentence": 7
+  },
+  {
+   "text": "tech,",
+   "kw": false,
+   "start": 49.063,
+   "end": 49.463,
+   "sentence": 7
+  },
+  {
+   "text": "your",
+   "kw": false,
+   "start": 49.463,
+   "end": 49.663,
+   "sentence": 7
+  },
+  {
+   "text": "product",
+   "kw": false,
+   "start": 49.663,
+   "end": 50.143,
+   "sentence": 7
+  },
+  {
+   "text": "is",
+   "kw": false,
+   "start": 50.143,
+   "end": 50.383,
+   "sentence": 7
+  },
+  {
+   "text": "only",
+   "kw": false,
+   "start": 50.383,
+   "end": 50.623,
+   "sentence": 7
+  },
+  {
+   "text": "as",
+   "kw": false,
+   "start": 50.623,
+   "end": 50.823,
+   "sentence": 7
+  },
+  {
+   "text": "safe",
+   "kw": false,
+   "start": 50.823,
+   "end": 51.143,
+   "sentence": 7
+  },
+  {
+   "text": "as",
+   "kw": false,
+   "start": 51.143,
+   "end": 51.343,
+   "sentence": 7
+  },
+  {
+   "text": "its",
+   "kw": false,
+   "start": 51.343,
+   "end": 51.543,
+   "sentence": 7
+  },
+  {
+   "text": "supply",
+   "kw": true,
+   "start": 51.543,
+   "end": 51.989,
+   "sentence": 7
+  },
+  {
+   "text": "chain.",
+   "kw": true,
+   "start": 51.989,
+   "end": 52.371,
+   "sentence": 7
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.25,
+   "end": 1.41,
+   "words": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "start": 1.41,
+   "end": 2.49,
+   "words": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "start": 2.49,
+   "end": 2.97,
+   "words": [
+    6
+   ]
+  },
+  {
+   "start": 2.97,
+   "end": 4.33,
+   "words": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "start": 4.33,
+   "end": 5.718,
+   "words": [
+    10,
+    11
+   ]
+  },
+  {
+   "start": 5.748,
+   "end": 7.348,
+   "words": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "start": 7.348,
+   "end": 8.268,
+   "words": [
+    15,
+    16
+   ]
+  },
+  {
+   "start": 8.268,
+   "end": 9.461,
+   "words": [
+    17
+   ]
+  },
+  {
+   "start": 9.461,
+   "end": 9.908,
+   "words": [
+    18
+   ]
+  },
+  {
+   "start": 9.908,
+   "end": 11.268,
+   "words": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "start": 11.268,
+   "end": 12.927,
+   "words": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "start": 12.927,
+   "end": 13.886,
+   "words": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "start": 13.886,
+   "end": 14.686,
+   "words": [
+    28,
+    29
+   ]
+  },
+  {
+   "start": 14.686,
+   "end": 15.367,
+   "words": [
+    30
+   ]
+  },
+  {
+   "start": 15.367,
+   "end": 16.446,
+   "words": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "start": 16.446,
+   "end": 17.927,
+   "words": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "start": 17.927,
+   "end": 18.595000000000002,
+   "words": [
+    37
+   ]
+  },
+  {
+   "start": 18.625,
+   "end": 19.465,
+   "words": [
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "start": 19.465,
+   "end": 20.145,
+   "words": [
+    41,
+    42
+   ]
+  },
+  {
+   "start": 20.145,
+   "end": 21.185,
+   "words": [
+    43,
+    44
+   ]
+  },
+  {
+   "start": 21.185,
+   "end": 22.385,
+   "words": [
+    45,
+    46
+   ]
+  },
+  {
+   "start": 22.385,
+   "end": 23.505,
+   "words": [
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "start": 23.505,
+   "end": 24.585,
+   "words": [
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "start": 24.585,
+   "end": 25.185,
+   "words": [
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "start": 25.185,
+   "end": 25.707,
+   "words": [
+    56
+   ]
+  },
+  {
+   "start": 25.707,
+   "end": 27.16,
+   "words": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "start": 27.16,
+   "end": 28.547,
+   "words": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "start": 28.547,
+   "end": 29.627,
+   "words": [
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "start": 29.627,
+   "end": 31.267,
+   "words": [
+    66,
+    67,
+    68
+   ]
+  },
+  {
+   "start": 31.267,
+   "end": 32.027,
+   "words": [
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "start": 32.027,
+   "end": 32.987,
+   "words": [
+    72,
+    73
+   ]
+  },
+  {
+   "start": 32.987,
+   "end": 35.042,
+   "words": [
+    74,
+    75
+   ]
+  },
+  {
+   "start": 35.072,
+   "end": 35.792,
+   "words": [
+    76,
+    77
+   ]
+  },
+  {
+   "start": 35.792,
+   "end": 37.272,
+   "words": [
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "start": 37.272,
+   "end": 37.832,
+   "words": [
+    81
+   ]
+  },
+  {
+   "start": 37.832,
+   "end": 39.072,
+   "words": [
+    82,
+    83,
+    84
+   ]
+  },
+  {
+   "start": 39.072,
+   "end": 39.952,
+   "words": [
+    85
+   ]
+  },
+  {
+   "start": 39.952,
+   "end": 40.992,
+   "words": [
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "start": 40.992,
+   "end": 42.312,
+   "words": [
+    89,
+    90,
+    91
+   ]
+  },
+  {
+   "start": 42.312,
+   "end": 43.106,
+   "words": [
+    92
+   ]
+  },
+  {
+   "start": 43.116,
+   "end": 44.596,
+   "words": [
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "start": 44.596,
+   "end": 45.796,
+   "words": [
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "start": 45.796,
+   "end": 47.036,
+   "words": [
+    99,
+    100,
+    101
+   ]
+  },
+  {
+   "start": 47.036,
+   "end": 48.076,
+   "words": [
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "start": 48.076,
+   "end": 48.833,
+   "words": [
+    105,
+    106
+   ]
+  },
+  {
+   "start": 48.863,
+   "end": 49.463,
+   "words": [
+    107,
+    108
+   ]
+  },
+  {
+   "start": 49.463,
+   "end": 50.383,
+   "words": [
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "start": 50.383,
+   "end": 51.143,
+   "words": [
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "start": 51.143,
+   "end": 51.989,
+   "words": [
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "start": 51.989,
+   "end": 52.971000000000004,
+   "words": [
+    118
+   ]
+  }
+ ]
+}
