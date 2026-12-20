@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Byteling short</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin:0; background:#0a0806; overflow:hidden; }
+  #stage { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:'Inter',sans-serif; color:#fff; }
+  #gl { position:absolute; inset:0; width:1080px; height:1920px; display:block; }
+  /* documentary grade: warm vignette + film grain */
+  #vig { position:absolute; inset:0; pointer-events:none;
+    background:
+      radial-gradient(ellipse 80% 62% at 50% 42%, rgba(10,8,6,0) 52%, rgba(6,4,2,.78) 100%),
+      linear-gradient(to bottom, rgba(6,4,2,.5) 0, rgba(6,4,2,0) 12%, rgba(6,4,2,0) 62%, rgba(6,4,2,.82) 72%, rgba(6,4,2,.95) 100%); }
+  #grain { position:absolute; inset:0; width:1080px; height:1920px; opacity:.11; mix-blend-mode:overlay; pointer-events:none; }
+  #marks { position:absolute; inset:0; width:1080px; height:1920px; pointer-events:none; overflow:visible; }
+  #marks path { fill:none; stroke:#e11d2a; stroke-width:9; stroke-linecap:round; stroke-linejoin:round; filter:drop-shadow(0 2px 3px rgba(0,0,0,.6)); }
+
+  /* labels: black name tags like an archive documentary */
+  .tag { position:absolute; left:0; top:0; transform-origin:0 0; white-space:nowrap;
+    font:800 48px 'Inter',sans-serif; letter-spacing:.2px; padding:10px 22px 12px; border-radius:6px;
+    background:rgba(12,10,8,.9); color:#fff; border-left:8px solid var(--c,#e11d2a);
+    box-shadow:0 10px 26px rgba(0,0,0,.6); }
+  .tag small { display:block; font:600 30px 'Inter',sans-serif; color:#d6cbb8; margin-top:2px; }
+  .tag.big { font-size:58px; }
+  .tag.tape { background:#efe4c8; color:#1b1510; border-left:none; border-radius:2px; font:800 46px 'JetBrains Mono',monospace;
+    box-shadow:0 6px 16px rgba(0,0,0,.55); }
+
+  /* captions */
+  #cap { position:absolute; left:50px; right:50px; top:1350px; height:240px; display:flex; flex-wrap:wrap; align-content:center; justify-content:center; gap:4px 24px; }
+  #cap span { display:inline-block; font:900 88px/1.12 'Inter'; letter-spacing:-2px; color:#fff; transform-origin:50% 70%;
+    -webkit-text-stroke:14px #0b0806; paint-order:stroke fill; text-shadow:0 10px 30px rgba(0,0,0,.9); }
+  #flash { position:absolute; inset:0; background:#fff3e0; opacity:0; pointer-events:none; }
+  #black { position:absolute; inset:0; background:#000; opacity:0; pointer-events:none; }
+  #prog { position:absolute; left:0; top:0; height:8px; background:linear-gradient(90deg,#e11d2a,#ffd84a); width:0; opacity:.85; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="vig"></div>
+  <svg id="marks" viewBox="0 0 1080 1920"></svg>
+  <div id="tags"></div>
+  <canvas id="grain" width="540" height="960"></canvas>
+  <div id="cap"></div>
+  <div id="flash"></div>
+  <div id="black"></div>
+  <div id="prog"></div>
+</div>
+<script type="module" src="./scene.js"></script>
+</body>
+</html>

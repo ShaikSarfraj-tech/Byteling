@@ -1,0 +1,1507 @@
+{
+ "duration": 54.823,
+ "sentences": [
+  {
+   "index": 0,
+   "start": 0.25,
+   "end": 3.473,
+   "text": "The internet has a weak spot. It's on the ocean floor."
+  },
+  {
+   "index": 1,
+   "start": 3.873,
+   "end": 10.578,
+   "text": "Almost all data between continents runs through undersea cables. Satellites carry only a tiny share."
+  },
+  {
+   "index": 2,
+   "start": 10.978,
+   "end": 17.852,
+   "text": "February 2024, The Red Sea. A cargo ship hit by Houthi missiles drifts with its anchor down."
+  },
+  {
+   "index": 3,
+   "start": 18.152,
+   "end": 22.676,
+   "text": "Three cables are cut, and about a quarter of Red Sea traffic is disrupted."
+  },
+  {
+   "index": 4,
+   "start": 23.076,
+   "end": 29.486,
+   "text": "November. The Baltic. Two more cables go dark. A Chinese ship, the Yi Peng 3, is suspected."
+  },
+  {
+   "index": 5,
+   "start": 29.786,
+   "end": 36.005,
+   "text": "Christmas Day. A tanker, the Eagle S, drags its anchor through a power cable and four data cables."
+  },
+  {
+   "index": 6,
+   "start": 36.305,
+   "end": 40.198,
+   "text": "Finland seizes the ship. A court later dismisses the charges."
+  },
+  {
+   "index": 7,
+   "start": 40.598,
+   "end": 46.764,
+   "text": "Now, the newest front: the Strait of Hormuz. Iran has threatened permits and fees for the cables below."
+  },
+  {
+   "index": 8,
+   "start": 47.164,
+   "end": 52.097,
+   "text": "The pattern? No one bombs the internet. It's anchors, permits, and deniability."
+  },
+  {
+   "index": 9,
+   "start": 52.497,
+   "end": 53.923,
+   "text": "This case is still open."
+  }
+ ],
+ "words": [
+  {
+   "text": "The",
+   "kw": false,
+   "start": 0.25,
+   "end": 0.37,
+   "sentence": 0
+  },
+  {
+   "text": "internet",
+   "kw": false,
+   "start": 0.37,
+   "end": 0.85,
+   "sentence": 0
+  },
+  {
+   "text": "has",
+   "kw": false,
+   "start": 0.85,
+   "end": 1.01,
+   "sentence": 0
+  },
+  {
+   "text": "a",
+   "kw": false,
+   "start": 1.01,
+   "end": 1.13,
+   "sentence": 0
+  },
+  {
+   "text": "weak",
+   "kw": true,
+   "start": 1.13,
+   "end": 1.49,
+   "sentence": 0
+  },
+  {
+   "text": "spot.",
+   "kw": true,
+   "start": 1.49,
+   "end": 1.93,
+   "sentence": 0
+  },
+  {
+   "text": "It's",
+   "kw": false,
+   "start": 1.93,
+   "end": 2.21,
+   "sentence": 0
+  },
+  {
+   "text": "on",
+   "kw": false,
+   "start": 2.21,
+   "end": 2.37,
+   "sentence": 0
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 2.37,
+   "end": 2.57,
+   "sentence": 0
+  },
+  {
+   "text": "ocean",
+   "kw": true,
+   "start": 2.57,
+   "end": 3.13,
+   "sentence": 0
+  },
+  {
+   "text": "floor.",
+   "kw": true,
+   "start": 3.13,
+   "end": 3.473,
+   "sentence": 0
+  },
+  {
+   "text": "Almost",
+   "kw": false,
+   "start": 3.873,
+   "end": 4.233,
+   "sentence": 1
+  },
+  {
+   "text": "all",
+   "kw": false,
+   "start": 4.233,
+   "end": 4.473,
+   "sentence": 1
+  },
+  {
+   "text": "data",
+   "kw": false,
+   "start": 4.473,
+   "end": 4.913,
+   "sentence": 1
+  },
+  {
+   "text": "between",
+   "kw": false,
+   "start": 4.913,
+   "end": 5.233,
+   "sentence": 1
+  },
+  {
+   "text": "continents",
+   "kw": false,
+   "start": 5.233,
+   "end": 5.913,
+   "sentence": 1
+  },
+  {
+   "text": "runs",
+   "kw": false,
+   "start": 5.913,
+   "end": 6.353,
+   "sentence": 1
+  },
+  {
+   "text": "through",
+   "kw": false,
+   "start": 6.353,
+   "end": 6.633,
+   "sentence": 1
+  },
+  {
+   "text": "undersea",
+   "kw": false,
+   "start": 6.633,
+   "end": 7.233,
+   "sentence": 1
+  },
+  {
+   "text": "cables.",
+   "kw": true,
+   "start": 7.233,
+   "end": 7.953,
+   "sentence": 1
+  },
+  {
+   "text": "Satellites",
+   "kw": false,
+   "start": 7.953,
+   "end": 8.833,
+   "sentence": 1
+  },
+  {
+   "text": "carry",
+   "kw": false,
+   "start": 8.833,
+   "end": 9.313,
+   "sentence": 1
+  },
+  {
+   "text": "only",
+   "kw": false,
+   "start": 9.313,
+   "end": 9.593,
+   "sentence": 1
+  },
+  {
+   "text": "a",
+   "kw": false,
+   "start": 9.593,
+   "end": 9.753,
+   "sentence": 1
+  },
+  {
+   "text": "tiny",
+   "kw": true,
+   "start": 9.753,
+   "end": 10.313,
+   "sentence": 1
+  },
+  {
+   "text": "share.",
+   "kw": false,
+   "start": 10.313,
+   "end": 10.578,
+   "sentence": 1
+  },
+  {
+   "text": "February",
+   "kw": false,
+   "start": 10.978,
+   "end": 11.618,
+   "sentence": 2
+  },
+  {
+   "text": "2024,",
+   "kw": true,
+   "start": 11.618,
+   "end": 12.698,
+   "sentence": 2
+  },
+  {
+   "text": "The",
+   "kw": false,
+   "start": 12.698,
+   "end": 12.898,
+   "sentence": 2
+  },
+  {
+   "text": "Red",
+   "kw": true,
+   "start": 12.898,
+   "end": 13.298,
+   "sentence": 2
+  },
+  {
+   "text": "Sea.",
+   "kw": true,
+   "start": 13.298,
+   "end": 13.778,
+   "sentence": 2
+  },
+  {
+   "text": "A",
+   "kw": false,
+   "start": 13.778,
+   "end": 14.018,
+   "sentence": 2
+  },
+  {
+   "text": "cargo",
+   "kw": false,
+   "start": 14.018,
+   "end": 14.618,
+   "sentence": 2
+  },
+  {
+   "text": "ship",
+   "kw": false,
+   "start": 14.618,
+   "end": 14.938,
+   "sentence": 2
+  },
+  {
+   "text": "hit",
+   "kw": false,
+   "start": 14.938,
+   "end": 15.178,
+   "sentence": 2
+  },
+  {
+   "text": "by",
+   "kw": false,
+   "start": 15.178,
+   "end": 15.37,
+   "sentence": 2
+  },
+  {
+   "text": "Houthi",
+   "kw": false,
+   "start": 15.37,
+   "end": 15.818,
+   "sentence": 2
+  },
+  {
+   "text": "missiles",
+   "kw": false,
+   "start": 15.818,
+   "end": 16.338,
+   "sentence": 2
+  },
+  {
+   "text": "drifts",
+   "kw": false,
+   "start": 16.338,
+   "end": 16.778,
+   "sentence": 2
+  },
+  {
+   "text": "with",
+   "kw": false,
+   "start": 16.778,
+   "end": 16.938,
+   "sentence": 2
+  },
+  {
+   "text": "its",
+   "kw": false,
+   "start": 16.938,
+   "end": 17.138,
+   "sentence": 2
+  },
+  {
+   "text": "anchor",
+   "kw": true,
+   "start": 17.138,
+   "end": 17.554,
+   "sentence": 2
+  },
+  {
+   "text": "down.",
+   "kw": false,
+   "start": 17.554,
+   "end": 17.852,
+   "sentence": 2
+  },
+  {
+   "text": "Three",
+   "kw": false,
+   "start": 18.152,
+   "end": 18.432,
+   "sentence": 3
+  },
+  {
+   "text": "cables",
+   "kw": false,
+   "start": 18.432,
+   "end": 18.952,
+   "sentence": 3
+  },
+  {
+   "text": "are",
+   "kw": false,
+   "start": 18.952,
+   "end": 19.152,
+   "sentence": 3
+  },
+  {
+   "text": "cut,",
+   "kw": true,
+   "start": 19.152,
+   "end": 19.552,
+   "sentence": 3
+  },
+  {
+   "text": "and",
+   "kw": false,
+   "start": 19.552,
+   "end": 19.752,
+   "sentence": 3
+  },
+  {
+   "text": "about",
+   "kw": false,
+   "start": 19.752,
+   "end": 19.992,
+   "sentence": 3
+  },
+  {
+   "text": "a",
+   "kw": false,
+   "start": 19.992,
+   "end": 20.152,
+   "sentence": 3
+  },
+  {
+   "text": "quarter",
+   "kw": true,
+   "start": 20.152,
+   "end": 20.552,
+   "sentence": 3
+  },
+  {
+   "text": "of",
+   "kw": false,
+   "start": 20.552,
+   "end": 20.712,
+   "sentence": 3
+  },
+  {
+   "text": "Red",
+   "kw": false,
+   "start": 20.712,
+   "end": 20.992,
+   "sentence": 3
+  },
+  {
+   "text": "Sea",
+   "kw": false,
+   "start": 20.992,
+   "end": 21.352,
+   "sentence": 3
+  },
+  {
+   "text": "traffic",
+   "kw": false,
+   "start": 21.352,
+   "end": 21.832,
+   "sentence": 3
+  },
+  {
+   "text": "is",
+   "kw": false,
+   "start": 21.832,
+   "end": 22.072,
+   "sentence": 3
+  },
+  {
+   "text": "disrupted.",
+   "kw": false,
+   "start": 22.072,
+   "end": 22.676,
+   "sentence": 3
+  },
+  {
+   "text": "November.",
+   "kw": false,
+   "start": 23.076,
+   "end": 23.716,
+   "sentence": 4
+  },
+  {
+   "text": "The",
+   "kw": false,
+   "start": 23.716,
+   "end": 23.916,
+   "sentence": 4
+  },
+  {
+   "text": "Baltic.",
+   "kw": true,
+   "start": 23.916,
+   "end": 24.636,
+   "sentence": 4
+  },
+  {
+   "text": "Two",
+   "kw": false,
+   "start": 24.636,
+   "end": 24.876,
+   "sentence": 4
+  },
+  {
+   "text": "more",
+   "kw": false,
+   "start": 24.876,
+   "end": 25.156,
+   "sentence": 4
+  },
+  {
+   "text": "cables",
+   "kw": false,
+   "start": 25.156,
+   "end": 25.716,
+   "sentence": 4
+  },
+  {
+   "text": "go",
+   "kw": false,
+   "start": 25.716,
+   "end": 25.996,
+   "sentence": 4
+  },
+  {
+   "text": "dark.",
+   "kw": false,
+   "start": 25.996,
+   "end": 26.436,
+   "sentence": 4
+  },
+  {
+   "text": "A",
+   "kw": false,
+   "start": 26.436,
+   "end": 26.676,
+   "sentence": 4
+  },
+  {
+   "text": "Chinese",
+   "kw": false,
+   "start": 26.676,
+   "end": 27.276,
+   "sentence": 4
+  },
+  {
+   "text": "ship,",
+   "kw": false,
+   "start": 27.276,
+   "end": 27.596,
+   "sentence": 4
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 27.596,
+   "end": 27.836,
+   "sentence": 4
+  },
+  {
+   "text": "Yi",
+   "kw": true,
+   "start": 27.836,
+   "end": 28.016,
+   "sentence": 4
+  },
+  {
+   "text": "Peng",
+   "kw": true,
+   "start": 28.016,
+   "end": 28.316,
+   "sentence": 4
+  },
+  {
+   "text": "3,",
+   "kw": true,
+   "start": 28.316,
+   "end": 28.636,
+   "sentence": 4
+  },
+  {
+   "text": "is",
+   "kw": false,
+   "start": 28.636,
+   "end": 28.876,
+   "sentence": 4
+  },
+  {
+   "text": "suspected.",
+   "kw": false,
+   "start": 28.876,
+   "end": 29.486,
+   "sentence": 4
+  },
+  {
+   "text": "Christmas",
+   "kw": false,
+   "start": 29.786,
+   "end": 30.386,
+   "sentence": 5
+  },
+  {
+   "text": "Day.",
+   "kw": false,
+   "start": 30.386,
+   "end": 30.746,
+   "sentence": 5
+  },
+  {
+   "text": "A",
+   "kw": false,
+   "start": 30.746,
+   "end": 30.946,
+   "sentence": 5
+  },
+  {
+   "text": "tanker,",
+   "kw": false,
+   "start": 30.946,
+   "end": 31.546,
+   "sentence": 5
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 31.546,
+   "end": 31.706,
+   "sentence": 5
+  },
+  {
+   "text": "Eagle",
+   "kw": true,
+   "start": 31.706,
+   "end": 32.146,
+   "sentence": 5
+  },
+  {
+   "text": "S,",
+   "kw": true,
+   "start": 32.146,
+   "end": 32.426,
+   "sentence": 5
+  },
+  {
+   "text": "drags",
+   "kw": false,
+   "start": 32.426,
+   "end": 32.946,
+   "sentence": 5
+  },
+  {
+   "text": "its",
+   "kw": false,
+   "start": 32.946,
+   "end": 33.146,
+   "sentence": 5
+  },
+  {
+   "text": "anchor",
+   "kw": false,
+   "start": 33.146,
+   "end": 33.586,
+   "sentence": 5
+  },
+  {
+   "text": "through",
+   "kw": false,
+   "start": 33.586,
+   "end": 33.746,
+   "sentence": 5
+  },
+  {
+   "text": "a",
+   "kw": false,
+   "start": 33.746,
+   "end": 33.906,
+   "sentence": 5
+  },
+  {
+   "text": "power",
+   "kw": true,
+   "start": 33.906,
+   "end": 34.226,
+   "sentence": 5
+  },
+  {
+   "text": "cable",
+   "kw": false,
+   "start": 34.226,
+   "end": 34.626,
+   "sentence": 5
+  },
+  {
+   "text": "and",
+   "kw": false,
+   "start": 34.626,
+   "end": 34.826,
+   "sentence": 5
+  },
+  {
+   "text": "four",
+   "kw": false,
+   "start": 34.826,
+   "end": 35.146,
+   "sentence": 5
+  },
+  {
+   "text": "data",
+   "kw": true,
+   "start": 35.146,
+   "end": 35.546,
+   "sentence": 5
+  },
+  {
+   "text": "cables.",
+   "kw": false,
+   "start": 35.546,
+   "end": 36.005,
+   "sentence": 5
+  },
+  {
+   "text": "Finland",
+   "kw": false,
+   "start": 36.305,
+   "end": 36.785,
+   "sentence": 6
+  },
+  {
+   "text": "seizes",
+   "kw": false,
+   "start": 36.785,
+   "end": 37.345,
+   "sentence": 6
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 37.345,
+   "end": 37.545,
+   "sentence": 6
+  },
+  {
+   "text": "ship.",
+   "kw": false,
+   "start": 37.545,
+   "end": 37.905,
+   "sentence": 6
+  },
+  {
+   "text": "A",
+   "kw": false,
+   "start": 37.905,
+   "end": 38.105,
+   "sentence": 6
+  },
+  {
+   "text": "court",
+   "kw": false,
+   "start": 38.105,
+   "end": 38.465,
+   "sentence": 6
+  },
+  {
+   "text": "later",
+   "kw": false,
+   "start": 38.465,
+   "end": 38.785,
+   "sentence": 6
+  },
+  {
+   "text": "dismisses",
+   "kw": true,
+   "start": 38.785,
+   "end": 39.465,
+   "sentence": 6
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 39.465,
+   "end": 39.665,
+   "sentence": 6
+  },
+  {
+   "text": "charges.",
+   "kw": false,
+   "start": 39.665,
+   "end": 40.198,
+   "sentence": 6
+  },
+  {
+   "text": "Now,",
+   "kw": false,
+   "start": 40.598,
+   "end": 40.838,
+   "sentence": 7
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 40.838,
+   "end": 41.038,
+   "sentence": 7
+  },
+  {
+   "text": "newest",
+   "kw": false,
+   "start": 41.038,
+   "end": 41.478,
+   "sentence": 7
+  },
+  {
+   "text": "front:",
+   "kw": false,
+   "start": 41.478,
+   "end": 41.918,
+   "sentence": 7
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 41.918,
+   "end": 42.078,
+   "sentence": 7
+  },
+  {
+   "text": "Strait",
+   "kw": false,
+   "start": 42.078,
+   "end": 42.438,
+   "sentence": 7
+  },
+  {
+   "text": "of",
+   "kw": false,
+   "start": 42.438,
+   "end": 42.702,
+   "sentence": 7
+  },
+  {
+   "text": "Hormuz.",
+   "kw": true,
+   "start": 42.702,
+   "end": 43.318,
+   "sentence": 7
+  },
+  {
+   "text": "Iran",
+   "kw": false,
+   "start": 43.318,
+   "end": 43.798,
+   "sentence": 7
+  },
+  {
+   "text": "has",
+   "kw": false,
+   "start": 43.798,
+   "end": 44.038,
+   "sentence": 7
+  },
+  {
+   "text": "threatened",
+   "kw": false,
+   "start": 44.038,
+   "end": 44.558,
+   "sentence": 7
+  },
+  {
+   "text": "permits",
+   "kw": true,
+   "start": 44.558,
+   "end": 45.038,
+   "sentence": 7
+  },
+  {
+   "text": "and",
+   "kw": false,
+   "start": 45.038,
+   "end": 45.238,
+   "sentence": 7
+  },
+  {
+   "text": "fees",
+   "kw": true,
+   "start": 45.238,
+   "end": 45.598,
+   "sentence": 7
+  },
+  {
+   "text": "for",
+   "kw": false,
+   "start": 45.598,
+   "end": 45.718,
+   "sentence": 7
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 45.718,
+   "end": 45.878,
+   "sentence": 7
+  },
+  {
+   "text": "cables",
+   "kw": false,
+   "start": 45.878,
+   "end": 46.438,
+   "sentence": 7
+  },
+  {
+   "text": "below.",
+   "kw": false,
+   "start": 46.438,
+   "end": 46.764,
+   "sentence": 7
+  },
+  {
+   "text": "The",
+   "kw": false,
+   "start": 47.164,
+   "end": 47.324,
+   "sentence": 8
+  },
+  {
+   "text": "pattern?",
+   "kw": false,
+   "start": 47.324,
+   "end": 47.884,
+   "sentence": 8
+  },
+  {
+   "text": "No",
+   "kw": false,
+   "start": 47.884,
+   "end": 48.164,
+   "sentence": 8
+  },
+  {
+   "text": "one",
+   "kw": false,
+   "start": 48.164,
+   "end": 48.404,
+   "sentence": 8
+  },
+  {
+   "text": "bombs",
+   "kw": false,
+   "start": 48.404,
+   "end": 48.884,
+   "sentence": 8
+  },
+  {
+   "text": "the",
+   "kw": false,
+   "start": 48.884,
+   "end": 49.084,
+   "sentence": 8
+  },
+  {
+   "text": "internet.",
+   "kw": false,
+   "start": 49.084,
+   "end": 49.644,
+   "sentence": 8
+  },
+  {
+   "text": "It's",
+   "kw": false,
+   "start": 49.644,
+   "end": 49.964,
+   "sentence": 8
+  },
+  {
+   "text": "anchors,",
+   "kw": true,
+   "start": 49.964,
+   "end": 50.564,
+   "sentence": 8
+  },
+  {
+   "text": "permits,",
+   "kw": true,
+   "start": 50.564,
+   "end": 51.084,
+   "sentence": 8
+  },
+  {
+   "text": "and",
+   "kw": false,
+   "start": 51.084,
+   "end": 51.284,
+   "sentence": 8
+  },
+  {
+   "text": "deniability.",
+   "kw": true,
+   "start": 51.284,
+   "end": 52.097,
+   "sentence": 8
+  },
+  {
+   "text": "This",
+   "kw": false,
+   "start": 52.497,
+   "end": 52.697,
+   "sentence": 9
+  },
+  {
+   "text": "case",
+   "kw": false,
+   "start": 52.697,
+   "end": 53.017,
+   "sentence": 9
+  },
+  {
+   "text": "is",
+   "kw": false,
+   "start": 53.017,
+   "end": 53.257,
+   "sentence": 9
+  },
+  {
+   "text": "still",
+   "kw": false,
+   "start": 53.257,
+   "end": 53.577,
+   "sentence": 9
+  },
+  {
+   "text": "open.",
+   "kw": true,
+   "start": 53.577,
+   "end": 53.923,
+   "sentence": 9
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.25,
+   "end": 1.01,
+   "words": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "start": 1.01,
+   "end": 1.93,
+   "words": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "start": 1.93,
+   "end": 2.57,
+   "words": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "start": 2.57,
+   "end": 3.823,
+   "words": [
+    9,
+    10
+   ]
+  },
+  {
+   "start": 3.873,
+   "end": 4.913,
+   "words": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "start": 4.913,
+   "end": 5.913,
+   "words": [
+    14,
+    15
+   ]
+  },
+  {
+   "start": 5.913,
+   "end": 7.233,
+   "words": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "start": 7.233,
+   "end": 7.953,
+   "words": [
+    19
+   ]
+  },
+  {
+   "start": 7.953,
+   "end": 9.593,
+   "words": [
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "start": 9.593,
+   "end": 10.927999999999999,
+   "words": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "start": 10.978,
+   "end": 12.698,
+   "words": [
+    26,
+    27
+   ]
+  },
+  {
+   "start": 12.698,
+   "end": 13.778,
+   "words": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "start": 13.778,
+   "end": 14.938,
+   "words": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "start": 14.938,
+   "end": 15.818,
+   "words": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "start": 15.818,
+   "end": 16.938,
+   "words": [
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "start": 16.938,
+   "end": 18.152,
+   "words": [
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "start": 18.152,
+   "end": 19.152,
+   "words": [
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "start": 19.152,
+   "end": 19.552,
+   "words": [
+    46
+   ]
+  },
+  {
+   "start": 19.552,
+   "end": 20.152,
+   "words": [
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "start": 20.152,
+   "end": 20.992,
+   "words": [
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "start": 20.992,
+   "end": 22.072,
+   "words": [
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "start": 22.072,
+   "end": 23.026,
+   "words": [
+    56
+   ]
+  },
+  {
+   "start": 23.076,
+   "end": 23.716,
+   "words": [
+    57
+   ]
+  },
+  {
+   "start": 23.716,
+   "end": 24.636,
+   "words": [
+    58,
+    59
+   ]
+  },
+  {
+   "start": 24.636,
+   "end": 25.716,
+   "words": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "start": 25.716,
+   "end": 26.436,
+   "words": [
+    63,
+    64
+   ]
+  },
+  {
+   "start": 26.436,
+   "end": 27.596,
+   "words": [
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "start": 27.596,
+   "end": 28.316,
+   "words": [
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "start": 28.316,
+   "end": 28.636,
+   "words": [
+    71
+   ]
+  },
+  {
+   "start": 28.636,
+   "end": 29.786,
+   "words": [
+    72,
+    73
+   ]
+  },
+  {
+   "start": 29.786,
+   "end": 30.746,
+   "words": [
+    74,
+    75
+   ]
+  },
+  {
+   "start": 30.746,
+   "end": 31.546,
+   "words": [
+    76,
+    77
+   ]
+  },
+  {
+   "start": 31.546,
+   "end": 32.426,
+   "words": [
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "start": 32.426,
+   "end": 33.586,
+   "words": [
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "start": 33.586,
+   "end": 34.226,
+   "words": [
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "start": 34.226,
+   "end": 35.146,
+   "words": [
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "start": 35.146,
+   "end": 36.305,
+   "words": [
+    90,
+    91
+   ]
+  },
+  {
+   "start": 36.305,
+   "end": 37.545,
+   "words": [
+    92,
+    93,
+    94
+   ]
+  },
+  {
+   "start": 37.545,
+   "end": 37.905,
+   "words": [
+    95
+   ]
+  },
+  {
+   "start": 37.905,
+   "end": 38.785,
+   "words": [
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "start": 38.785,
+   "end": 40.548,
+   "words": [
+    99,
+    100,
+    101
+   ]
+  },
+  {
+   "start": 40.598,
+   "end": 40.838,
+   "words": [
+    102
+   ]
+  },
+  {
+   "start": 40.838,
+   "end": 41.918,
+   "words": [
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "start": 41.918,
+   "end": 42.702,
+   "words": [
+    106,
+    107,
+    108
+   ]
+  },
+  {
+   "start": 42.702,
+   "end": 43.318,
+   "words": [
+    109
+   ]
+  },
+  {
+   "start": 43.318,
+   "end": 44.558,
+   "words": [
+    110,
+    111,
+    112
+   ]
+  },
+  {
+   "start": 44.558,
+   "end": 45.598,
+   "words": [
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "start": 45.598,
+   "end": 46.438,
+   "words": [
+    116,
+    117,
+    118
+   ]
+  },
+  {
+   "start": 46.438,
+   "end": 47.114000000000004,
+   "words": [
+    119
+   ]
+  },
+  {
+   "start": 47.164,
+   "end": 47.884,
+   "words": [
+    120,
+    121
+   ]
+  },
+  {
+   "start": 47.884,
+   "end": 48.884,
+   "words": [
+    122,
+    123,
+    124
+   ]
+  },
+  {
+   "start": 48.884,
+   "end": 49.644,
+   "words": [
+    125,
+    126
+   ]
+  },
+  {
+   "start": 49.644,
+   "end": 50.564,
+   "words": [
+    127,
+    128
+   ]
+  },
+  {
+   "start": 50.564,
+   "end": 51.084,
+   "words": [
+    129
+   ]
+  },
+  {
+   "start": 51.084,
+   "end": 52.447,
+   "words": [
+    130,
+    131
+   ]
+  },
+  {
+   "start": 52.497,
+   "end": 53.257,
+   "words": [
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "start": 53.257,
+   "end": 54.523,
+   "words": [
+    135,
+    136
+   ]
+  }
+ ]
+}

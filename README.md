@@ -27,6 +27,7 @@ and deliverables in `episodes/<name>/`:
 - `2026-12-19-idempotency-keys` — "Why you don't get charged twice" (idempotency keys, Stripe, IETF draft)
 - `2026-12-19-jwt-logout` — "Why logging out doesn't kill your JWT" (stateless tokens, refresh tokens, denylist)
 - `2026-12-20-chip-war-rare-earths` — "Nvidia paused China chips. China holds the rare earths." (export controls, dysprosium)
+- `2026-12-20-undersea-cable-files` — "Who is cutting the internet?" (Bytelink Files Ep 1, documentary case-file format: Red Sea, Baltic, Hormuz)
 
 ## How it works
 
@@ -37,6 +38,7 @@ and deliverables in `episodes/<name>/`:
    lands on the spoken word.
 4. `src/sfx.py` — synthesises noise-based effects and mixes them ~20 dB under the voice.
 5. `index.html` + `scene.js` — a deterministic three.js scene + HTML overlay (`renderFrame(t)`).
+   Documentary episodes also read `src/assets/countries.geo.json` (world.geo.json, from public-domain Natural Earth) for atlas maps.
 6. `src/render.mjs` — headless Chromium renders every frame; `build.sh` muxes with ffmpeg.
 
 ## Rebuild

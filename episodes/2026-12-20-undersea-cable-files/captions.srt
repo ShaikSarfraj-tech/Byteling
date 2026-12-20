@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:01,930
+The internet has a weak spot.
+
+2
+00:00:01,930 --> 00:00:03,823
+It's on the ocean floor.
+
+3
+00:00:03,873 --> 00:00:05,913
+Almost all data between continents
+
+4
+00:00:05,913 --> 00:00:07,953
+runs through undersea cables.
+
+5
+00:00:07,953 --> 00:00:10,928
+Satellites carry only a tiny share.
+
+6
+00:00:10,978 --> 00:00:13,778
+February 2024, The Red Sea.
+
+7
+00:00:13,778 --> 00:00:15,818
+A cargo ship hit by Houthi
+
+8
+00:00:15,818 --> 00:00:18,152
+missiles drifts with its anchor down.
+
+9
+00:00:18,152 --> 00:00:20,152
+Three cables are cut, and about a
+
+10
+00:00:20,152 --> 00:00:23,026
+quarter of Red Sea traffic is disrupted.
+
+11
+00:00:23,076 --> 00:00:23,716
+November.
+
+12
+00:00:23,716 --> 00:00:24,636
+The Baltic.
+
+13
+00:00:24,636 --> 00:00:26,436
+Two more cables go dark.
+
+14
+00:00:26,436 --> 00:00:28,636
+A Chinese ship, the Yi Peng 3,
+
+15
+00:00:28,636 --> 00:00:29,786
+is suspected.
+
+16
+00:00:29,786 --> 00:00:30,746
+Christmas Day.
+
+17
+00:00:30,746 --> 00:00:33,586
+A tanker, the Eagle S, drags its anchor
+
+18
+00:00:33,586 --> 00:00:35,146
+through a power cable and four
+
+19
+00:00:35,146 --> 00:00:36,305
+data cables.
+
+20
+00:00:36,305 --> 00:00:37,905
+Finland seizes the ship.
+
+21
+00:00:37,905 --> 00:00:40,548
+A court later dismisses the charges.
+
+22
+00:00:40,598 --> 00:00:42,702
+Now, the newest front: the Strait of
+
+23
+00:00:42,702 --> 00:00:43,318
+Hormuz.
+
+24
+00:00:43,318 --> 00:00:45,598
+Iran has threatened permits and fees
+
+25
+00:00:45,598 --> 00:00:47,114
+for the cables below.
+
+26
+00:00:47,164 --> 00:00:47,884
+The pattern?
+
+27
+00:00:47,884 --> 00:00:49,644
+No one bombs the internet.
+
+28
+00:00:49,644 --> 00:00:52,447
+It's anchors, permits, and deniability.
+
+29
+00:00:52,497 --> 00:00:54,523
+This case is still open.
+
